@@ -2,41 +2,23 @@
 
   <div class="wrapper">
 
-<!--     <h2 class="footer-heading">{{ site.title }}</h2> -->
-
     <div class="footer-col-wrapper">
-      <div class="footer-col  footer-col-1">
-        <ul class="contact-list">
-          <li><strong>{{ site.title }}</strong></li>
-      <li>{{ site.jobtitle }}</li>
-          <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-        </ul>
+      <div class="footer-col footer-col-1">
+        <span>&copy; 2026 Xiaohan Yan</span>
       </div>
 
-      <div class="footer-col  footer-col-2">
+      <div class="footer-col footer-col-2">
         <ul class="social-media-list">
-
-<li><a href="/cv/">CV and résumé</a></li>
-<li><a href="/publications/">Publications</a></li>
-
+          <li><a href="mailto:{{ site.email }}">Email</a></li>
 {% if site.google_scholar_id %}
-  <li>
-    <a href="https://scholar.google.com/citations?user={{ site.google_scholar_id }}">Google Scholar</a>
-  </li>
+          <li><a href="https://scholar.google.com/citations?user={{ site.google_scholar_id }}">Google Scholar</a></li>
 {% endif %}
-
 {% if site.github_username %}
-  <li>
-    <a href="https://github.com/{{ site.github_username }}">GitHub</a>
-  </li>
+          <li><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
 {% endif %}
-
 {% if site.linkedin_account %}
-  <li>
-    <a href="https://www.linkedin.com/in/{{ site.linkedin_account }}">LinkedIn</a>
-  </li>
+          <li><a href="https://www.linkedin.com/in/{{ site.linkedin_account }}">LinkedIn</a></li>
 {% endif %}
-
         </ul>
       </div>
     </div>

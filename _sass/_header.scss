@@ -1,216 +1,112 @@
 /**
- * Site header
+ * Site header and navigation
  */
 .site-header {
-    border-top: 0px solid $grey-color-dark;
-	border-bottom: 4px solid $yan-black;
-    min-height: 56px;
-    background: $yan-darkblue;
-    // Positioning context for the mobile navigation icon
+    border-bottom: 1px solid $grey-color-light;
+    background: $background-color;
     position: relative;
-
-}
-
-.site-title {
-    font-size: 26px;
-/* 		margin-top: 15px;
-    line-height: 40px; */
-    letter-spacing: -1px;
-    margin-bottom: 0;
-    float: left;
-    font-weight: 500;
-		font-family: 'Titillium Web', sans-serif;
-    color: #ffffff;
-    &,
-    &:visited {
-        color: #ffffff;
-    }
-    &,
-    &:hover {
-	text-decoration: none;
-}
 }
 
 .site-header .wrapper {
-	padding-top: 20px;
-	position: relative;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2em;
+    padding-top: 1.5em;
+    padding-bottom: 1.35em;
 }
 
-.site-nav ul li a {
-	color: #fff;
+.site-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: $text-color;
+    white-space: nowrap;
+
+    &,
+    &:visited,
+    &:hover {
+        color: $text-color;
+        text-decoration: none;
+    }
 }
-
-.site-nav ul {
-
-	text-align: right;
-	float: right;
-	padding-top: 9px;
-	font-size: 85%;
-	letter-spacing: 1px;
-	line-height: 1em;
-	font-weight: 600;
-	margin: 0;
-	padding: 0;
-	list-style-type: none;
-	text-transform: uppercase;
-		font-family: 'Titillium Web', sans-serif;
-
-}
-
-.site-nav .menu > li {
-	border-bottom: 3px solid transparent;
-	display: inline-block;
-	height: 23px;
-	line-height: normal;
-	margin: 12px 0 0 20px;
-	padding: 0 0 2px 0;
-	position: relative;
-	vertical-align: top;
-}
-
-.site-nav a {
-	display: block;
-        color: #ffffff;
-}
-
-/* Sub Menu */
-
-.site-nav .sub-menu a {
-	display: block;
-	font-weight: normal;
-	height: auto;
-	letter-spacing: 0;
-	line-height: 1.2em;
-	padding: 4px 10px;
-color: $yan-darkblue;
-
-}
-
-.site-nav .sub-menu a:hover {
-	color: $yan-darkblue;
-}
-.site-nav  .sub-menu {
-	background: #ffffff;
-	border-color: $yan-darkblue;
-	min-width: 265px;
-
-	z-index:2147483647;
-}
-.site-nav .sub-menu li.current-menu-item > a {
-	border-left-color: $yan-darkblue;
-	border-right-color: $yan-darkblue;
-	border-right: 0px;
-
-}
-
-
-.sub-menu {
-	border: 3px solid transparent;
-	border-top: 0;
-	/* bg and border colors set in header */
-	box-shadow: 0 2px 2px rgba(0,0,0,0.4);
-	-moz-box-shadow: 0 2px 2px rgba(0,0,0,0.4);
-	-webkit-box-shadow: 0 2px 2px rgba(0,0,0,0.4);
-	display: none;
-	right: -10px;
-	padding: 4px 0 3px 0;
-	position: absolute;
-	text-align: left;
-	text-transform: none;
-	top: 28px;
-	min-width: 265px;
-
-z-index:999;
-	font-family: Helvetica, Arial, Verdana, sans-serif;
-
-}
-
-.sub-menu li {
-	border-bottom: 0;
-	display: block;
-	height: auto;
-	margin: 3px 0;
-	padding: 0;
-	text-align: left;
-}
-
-.site-nav li:hover > .sub-menu {
-	display: block;
-}
-
-
-
-.site-nav h1 {
-	position: absolute;
-	left: -999em;
-}
-
 
 .site-nav {
-    float: right;
-    line-height: 40px;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    line-height: 1.4;
 
+    ul.menu {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .menu > li {
+        display: inline-block;
+        margin-left: 1.7em;
+        position: relative;
+    }
+
+    .menu > li:first-child {
+        margin-left: 0;
+    }
+
+    a {
+        color: $grey-color-dark;
+
+        &:hover {
+            color: $text-color;
+            text-decoration: none;
+            border-bottom: 1px solid $text-color;
+        }
+    }
+
+    /* dropdown for grouped links */
+    .sub-menu {
+        display: none;
+        position: absolute;
+        right: 0;
+        top: 100%;
+        z-index: 20;
+        min-width: 16em;
+        margin: 0.7em 0 0;
+        padding: 0.6em 0;
+        list-style: none;
+        background: $background-color;
+        border: 1px solid $grey-color-light;
+        border-radius: 4px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        text-transform: none;
+        letter-spacing: 0;
+        font-size: 0.88rem;
+
+        li {
+            display: block;
+            margin: 0;
+        }
+
+        a {
+            display: block;
+            padding: 0.3em 1em;
+            border: 0;
+            color: $grey-color-dark;
+
+            &:hover {
+                background: #f7f7f8;
+                color: $text-color;
+            }
+        }
+    }
+
+    li:hover > .sub-menu,
+    li:focus-within > .sub-menu {
+        display: block;
+    }
 
     .menu-icon {
         display: none;
     }
-
-    .page-link {
-        color: #ffffff;
-    background: $yan-darkblue;
-        line-height: $base-line-height;
-
-        // Gaps between nav items, but not on the first one
-        &:not(:first-child) {
-            margin-left: 20px;
-        }
-    }
-
-
-
-    @include media-query($on-palm) {
-        position: absolute;
-        top: 9px;
-        right: 30px;
-        background-color: $background-color;
-        border: 1px solid $grey-color-light;
-        border-radius: 5px;
-        text-align: right;
-
-        .menu-icon {
-            display: block;
-            float: right;
-            width: 36px;
-            height: 26px;
-            line-height: 0;
-            padding-top: 10px;
-            text-align: center;
-
-            > svg {
-                width: 18px;
-                height: 15px;
-
-                path {
-                    fill: $grey-color-dark;
-                }
-            }
-        }
-
-        .trigger {
-            clear: both;
-            display: none;
-        }
-
-        &:hover .trigger {
-            display: block;
-            padding-bottom: 5px;
-        }
-
-        .page-link {
-            display: block;
-            padding: 5px 10px;
-        }
-    }
 }
-
-

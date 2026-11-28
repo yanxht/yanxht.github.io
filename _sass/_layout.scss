@@ -1,156 +1,230 @@
+/**
+ * Page layout: content, home page, research entries, footer
+ */
 
-
-/* .site-nav {
-    float: right;
-    line-height: 40px;
-		margin-top: 15px;
-
-    .menu-icon {
-        display: none;
-    }
-
-    .page-link {
-        color: #ffffff;
-    background: #f66733;
-        line-height: $base-line-height;
-
-        // Gaps between nav items, but not on the first one
-        &:not(:first-child) {
-            margin-left: 20px;
-        }
-    }
-
-
+.page-content {
+    padding: 3.4em 0 4.5em;
 
     @include media-query($on-palm) {
-        position: absolute;
-        top: 9px;
-        right: 30px;
-        background-color: $background-color;
-        border: 1px solid $grey-color-light;
-        border-radius: 5px;
-        text-align: right;
-
-        .menu-icon {
-            display: block;
-            float: right;
-            width: 36px;
-            height: 26px;
-            line-height: 0;
-            padding-top: 10px;
-            text-align: center;
-
-            > svg {
-                width: 18px;
-                height: 15px;
-
-                path {
-                    fill: $grey-color-dark;
-                }
-            }
-        }
-
-        .trigger {
-            clear: both;
-            display: none;
-        }
-
-        &:hover .trigger {
-            display: block;
-            padding-bottom: 5px;
-        }
-
-        .page-link {
-            display: block;
-            padding: 5px 10px;
-        }
+        padding: 2.2em 0 3em;
     }
 }
-*/ 
 
+.post-header {
+    margin-bottom: 1.7em;
+}
+
+h1.post-title,
+h1 {
+    letter-spacing: -0.01em;
+}
+
+.post-content {
+    max-width: $measure;
+
+    h2 {
+        margin-top: 2.6em;
+    }
+
+    h3 {
+        font-style: normal;
+    }
+}
 
 
 /**
- * Site footer
+ * Home: a portrait rail and a prose column
+ */
+.home {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 4em;
+    align-items: start;
+}
+
+.home-side {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: $grey-color;
+
+    ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    li {
+        margin-bottom: 0.3em;
+    }
+}
+
+.home-photo {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 1.3em;
+}
+
+.home-name {
+    font-size: 1.02rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: $text-color;
+    margin-bottom: 0.5em;
+}
+
+.home-role {
+    margin-bottom: 1.2em;
+    color: $grey-color;
+}
+
+.home-main {
+    max-width: $measure;
+
+    p {
+        margin-bottom: 1.1em;
+    }
+
+    h2 {
+        margin-top: 2.2em;
+    }
+}
+
+.home-work {
+    list-style: none;
+    margin: 0 0 1.4em;
+    padding: 0;
+
+    li {
+        margin-bottom: 1em;
+        padding-left: 0;
+    }
+
+    .work-title {
+        font-weight: 600;
+
+        a {
+            color: $text-color;
+
+            &:hover {
+                color: $brand-color;
+                text-decoration: none;
+            }
+        }
+    }
+
+    .work-meta {
+        display: block;
+        font-size: $small-font-size;
+        color: $grey-color;
+        margin-top: 0.15em;
+    }
+}
+
+@include media-query($on-palm) {
+    .home {
+        grid-template-columns: 1fr;
+        gap: 2.2em;
+    }
+
+    .home-photo {
+        width: 132px;
+        height: 132px;
+        margin-bottom: 1em;
+    }
+}
+
+
+/**
+ * Research entries: a project with its publication attached
+ */
+.entry {
+    margin-bottom: 2em;
+
+    &:last-of-type {
+        margin-bottom: 2.6em;
+    }
+}
+
+.entry-title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.45;
+
+    a {
+        color: $text-color;
+
+        &:hover {
+            color: $brand-color;
+            text-decoration: none;
+        }
+    }
+}
+
+.entry-meta {
+    font-size: $small-font-size;
+    color: $grey-color;
+    margin: 0.2em 0 0.5em;
+}
+
+.entry p {
+    max-width: $measure;
+}
+
+
+/**
+ * Footer: one compact line of external links
  */
 .site-footer {
     border-top: 1px solid $grey-color-light;
-    padding: $spacing-unit 0;
+    padding: 1.4em 0 2.2em;
+    font-size: 0.82rem;
+    color: $grey-color;
 }
 
-.footer-heading {
-    font-size: 18px;
-    margin-bottom: $spacing-unit / 2;
+.footer-col-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1em;
+    flex-wrap: wrap;
 }
 
 .contact-list,
 .social-media-list {
     list-style: none;
-    margin-left: 0;
+    margin: 0;
+    padding: 0;
 }
 
-.footer-col-wrapper {
-    font-size: 15px;
+.social-media-list {
+    display: flex;
+    gap: 1.3em;
+    flex-wrap: wrap;
+}
+
+.site-footer a {
     color: $grey-color;
-    margin-left: -$spacing-unit / 2;
-    @extend %clearfix;
-}
 
-.footer-col {
-    float: left;
-    margin-bottom: $spacing-unit / 2;
-    padding-left: $spacing-unit / 2;
-}
-
-.footer-col-1 {
-    width: -webkit-calc(35% - (#{$spacing-unit} / 2));
-    width:         calc(35% - (#{$spacing-unit} / 2));
-}
-
-.footer-col-2 {
-    width: -webkit-calc(20% - (#{$spacing-unit} / 2));
-    width:         calc(20% - (#{$spacing-unit} / 2));
-}
-
-.footer-col-3 {
-    width: -webkit-calc(45% - (#{$spacing-unit} / 2));
-    width:         calc(45% - (#{$spacing-unit} / 2));
-}
-
-@include media-query($on-laptop) {
-    .footer-col-1,
-    .footer-col-2 {
-        width: -webkit-calc(50% - (#{$spacing-unit} / 2));
-        width:         calc(50% - (#{$spacing-unit} / 2));
-    }
-
-    .footer-col-3 {
-        width: -webkit-calc(100% - (#{$spacing-unit} / 2));
-        width:         calc(100% - (#{$spacing-unit} / 2));
+    &:hover {
+        color: $text-color;
     }
 }
 
 @include media-query($on-palm) {
-    .footer-col {
-        float: none;
-        width: -webkit-calc(100% - (#{$spacing-unit} / 2));
-        width:         calc(100% - (#{$spacing-unit} / 2));
+    .footer-col-wrapper {
+        flex-direction: column;
+        gap: 0.6em;
     }
 }
 
 
-
 /**
- * Page content
+ * Lists used by pages and posts
  */
-.page-content {
-    padding: $spacing-unit 0;
-}
-
-.page-heading {
-    font-size: 20px;
-}
-
 .post-list {
     margin-left: 0;
     list-style: none;
@@ -167,91 +241,29 @@
 
 .post-link {
     display: block;
-    font-size: 24px;
-}
-
-
-
-/**
- * Posts
- */
-.post-header {
-    margin-bottom: $spacing-unit;
-}
-
-h1 /* .post-title */ {
-/*    font-size: 42px; */
-    letter-spacing: -1px;
-    line-height: 1;
-		font-family: 'Titillium Web', sans-serif;
-		color: $yan-darkblue;
-
-    @include media-query($on-laptop) {
-/*        font-size: 36px; */
-    }
-}
-
-.post-content {
-    margin-bottom: $spacing-unit;
-
-    h2 {
-		font-family: 'Titillium Web', sans-serif;
-	font-weight: 500;
-/*        font-size: 32px; */
-
-        @include media-query($on-laptop) {
-/*            font-size: 28px; */
-        }
-    }
-
-    h3 {
-		font-style: italic;
-/*        font-size: 26px; */
-
-        @include media-query($on-laptop) {
-/*            font-size: 22px; */
-        }
-    }
-
-    h4 {
-/*       font-size: 20px; */
-
-        @include media-query($on-laptop) {
-/*            font-size: 18px; */
-        }
-    }
-}
-
-						.footnotes ol li {list-style-type:decimal;}
-						.footnotes ol {font-size:.85em; color:#666666;}	
-	
-html {
-  overflow-y: scroll;
+    font-size: 1.15rem;
 }
 
 ul.listing {
-	list-style-type: none;
-	margin-left: 0px;
+    list-style: none;
+    margin-left: 0;
 }
 
 ul.listing li.listing-seperator {
-	padding-top: 15px;
-	font-weight: bold;
-	font-family: 'Titillium Web', sans-serif;
-	font-size: 1.17em;
+    padding-top: 1.2em;
+    font-weight: 600;
 }
 
 ul.listing li.listing-item time {
-
-	color: #333;
-	font-weight: 500;
-	text-transform: uppercase;
-	padding-right: 10px;
+    color: $grey-color;
+    padding-right: 0.7em;
 }
 
-ul.listing li.listing-item a {
-	color: $yan-darkblue;
-	font-weight: 400;
-	font-family: 'Titillium Web', sans-serif;
+.footnotes ol {
+    font-size: 0.9em;
+    color: $grey-color;
 }
 
+html {
+    overflow-y: scroll;
+}

@@ -1,5 +1,5 @@
 <dl id="" class="wp-caption align{{include.align}}" style="width:{{include.width_perc}}%;min-width:50px">
 
-<dt><a href="{{ include.href }}"><img class="" src="{{ include.url }}" alt="" /></a></dt>
+<dt>{% if include.href %}<a href="{{ include.href }}"><img class="" src="{{ include.url }}" alt="{{ include.caption }}" /></a>{% else %}<img class="" src="{{ include.url }}" alt="{{ include.caption }}" />{% endif %}</dt>
 
 </dl>

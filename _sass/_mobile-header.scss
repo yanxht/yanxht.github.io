@@ -1,83 +1,80 @@
-@media only screen and (max-width: 600px) {
+/**
+ * Small screens: collapse the navigation behind a menu toggle
+ */
+@include media-query($on-palm) {
 
-.site-nav h1 {
-		border-bottom: 3px solid transparent;
-		cursor: pointer;
-		display: none; /* Standard. IE8+, Saf, FF3+ */
-		height: 23px;
-		left: auto;
-		margin-top: 10px;
-		position: static;
-		white-space: nowrap;
-	}
+    .site-header .wrapper {
+        align-items: center;
+        padding-top: 1.1em;
+        padding-bottom: 1.1em;
+    }
 
-.site-nav .menu {
-		border: 3px solid transparent;
-		border-top: 0;
-		/* bg and border colors set in header */
-		-moz-box-shadow: 0px 2px 2px rgba(0,0,0,0.8);
-		-webkit-box-shadow: 0px 2px 2px rgba(0,0,0,0.8);
-		box-shadow: 0px 2px 2px rgba(0,0,0,0.8);
-		/* Hide until activated */
-		display: block;
-		left: -3px;
-		min-width: 215px;
-/*		margin-top: 36px; */
-		padding: 4px 0;
-		position: relative;
-		right: -3px;
-		z-index: 999;
-	}
+    .site-nav {
+        position: relative;
 
+        .menu-icon {
+            display: block;
+            width: 30px;
+            height: 22px;
+            padding-top: 4px;
+            cursor: pointer;
 
-.site-nav .menu.open {
-		display: block;
-	}
+            > svg {
+                width: 22px;
+                height: 18px;
 
-.site-nav .menu li {
-		display: block;
-		margin: 0;
-		color: $yan-darkblue;
-	}
+                path {
+                    fill: $grey-color-dark;
+                }
+            }
+        }
 
-.site-nav ul.menu a {
-	background: #fff;
-	color: $yan-darkblue;
+        .trigger {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 100%;
+            z-index: 30;
+            min-width: 12em;
+            margin-top: 0.8em;
+            padding: 0.5em 0;
+            background: $background-color;
+            border: 1px solid $grey-color-light;
+            border-radius: 4px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            text-align: right;
+        }
 
+        &:hover .trigger,
+        &:focus-within .trigger {
+            display: block;
+        }
+
+        .menu > li {
+            display: block;
+            margin: 0;
+        }
+
+        .menu > li > a {
+            display: block;
+            padding: 0.45em 1em;
+            border: 0;
+        }
+
+        .sub-menu {
+            position: static;
+            display: none;
+            border: 0;
+            box-shadow: none;
+            margin: 0;
+            padding: 0 0 0.4em;
+            background: transparent;
+            text-align: right;
+        }
+
+        li:hover > .sub-menu,
+        li:focus-within > .sub-menu {
+            display: block;
+        }
+    }
 }
-
-.site-nav a,
-	.site-nav li.current-menu-item > a {
-		padding: 4px 10px;
-	}
-
-.site-nav .menu > li {
-		height: auto;
-		text-align: left;
-	}
-
-.site-nav .sub-menu {
-		border: 0;
-		-moz-box-shadow: none; /* FF3.5+ */
-		-webkit-box-shadow: none; /* Saf3+, Chrome */
-		box-shadow: none; /* Standard. Opera 10.5, IE9 */
-		display: block;
-		font-family: 'Titillium Web', Helvetica, Arial, Verdana, sans-serif;
-		position: relative;
-		min-width: 215px;
-		max-width: 215px;
-		top: auto;
-		text-transform: uppercase;
-		right: auto;
-		width: auto;
-	}
-
-	.site-nav .sub-menu {
-		padding-left: 16px;
-	}
-	.site-nav .sub-menu li.current-menu-item > a {
-		border: 0;
-	}
-
-}
-

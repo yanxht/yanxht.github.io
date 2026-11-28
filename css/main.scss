@@ -4,30 +4,29 @@
 @charset "utf-8";
 
 
-// Our variables
-$base-font-family: 'Open Sans', Helvetica, Arial, sans-serif;
-$base-font-size:   .95em;
-$small-font-size:  $base-font-size * 0.875;
-$base-line-height: 1.5;
-$spacing-unit:     30px;
+// Variables
+$base-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$base-font-size:   16px;
+$small-font-size:  0.84rem;
+$base-line-height: 1.62;
+$spacing-unit:     32px;
+$measure:          45rem;   // readable line length for prose
 
 
-$text-color:       #111;
-$background-color: #fdfdfd;
-$brand-color:      #0077CC;
-$clemson-purple:   #522d80;
-$clemson-orange:   #f66733;
-$yan-darkblue:     #24292E;
-$yan-black:        #211F1F;
-$grey-color:       #828282;
-$grey-color-light: lighten($grey-color, 40%);
-$grey-color-dark:  darken($grey-color, 25%);
+$text-color:       #1b1b1b;
+$background-color: #ffffff;
+$brand-color:      #0b5f9e;
+$yan-darkblue:     #1f2933;
+$yan-black:        #111111;
+$grey-color:       #6b7280;
+$grey-color-light: #e3e5e8;
+$grey-color-dark:  #2b3138;
 
 
 // Width of the content area
-$content-width:    950px;
-$on-palm:          600px;
-$on-laptop:        950px;
+$content-width:    1000px;
+$on-palm:          640px;
+$on-laptop:        900px;
 
 
 
@@ -42,16 +41,9 @@ $on-laptop:        950px;
 // Import partials from `sass_dir` (defaults to `_sass`)
 @import
         "header",
-	    "mobile-header",
+        "mobile-header",
         "base",
         "layout",
         "syntax-highlighting",
-	    "fancy-image"
+        "fancy-image"
 ;
-
-// Home page link row
-.home-links {
-    margin: $spacing-unit 0;
-    font-size: 1.05em;
-    line-height: 2;
-}

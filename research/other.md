@@ -4,6 +4,8 @@ title: Other Research
 permalink: /research/other/
 ---
 
+<p class="entry-meta">The Journal of Pediatrics, 2020 &middot; Scientific Reports, 2021 &middot; <a href="https://www.sciencedirect.com/science/article/pii/S002234762030010X">paper</a> &middot; <a href="https://www.nature.com/articles/s41598-021-81613-w">paper</a></p>
+
 ## Geographic Variation in Sudden Unexpected Infant Death in the United States
 
 {% include image_nocaption.html url="/images/geo_sids_gam.png" width_perc=30 align="right" %}
