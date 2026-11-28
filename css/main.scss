@@ -48,3 +48,10 @@ $on-laptop:        950px;
         "syntax-highlighting",
 	    "fancy-image"
 ;
+
+// Home page link row
+.home-links {
+    margin: $spacing-unit 0;
+    font-size: 1.05em;
+    line-height: 2;
+}

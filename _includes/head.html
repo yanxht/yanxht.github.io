@@ -3,14 +3,74 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+  {% if page.title and page.url != "/" %}
+    {% assign page_title = page.title | append: " | " | append: site.title %}
+  {% else %}
+    {% assign page_title = site.title %}
+  {% endif %}
+  <title>{{ page_title }}</title>
 
+  {% if page.description %}
+    {% assign page_description = page.description %}
+  {% elsif page.excerpt %}
+    {% assign page_description = page.excerpt | strip_html | strip_newlines | truncate: 160 %}
+  {% else %}
+    {% assign page_description = site.description %}
+  {% endif %}
+  <meta name="description" content="{{ page_description | strip_newlines }}">
+  <meta name="author" content="Xiaohan Yan">
+
+  {% assign canonical_url = page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url %}
+  <link rel="canonical" href="{{ canonical_url }}">
+
+  <!-- Social preview -->
+  {% assign og_image = page.og_image | default: site.og_image %}
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}profile{% endif %}">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description | strip_newlines }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  {% if og_image %}<meta property="og:image" content="{{ og_image | prepend: site.url }}">{% endif %}
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ page_title }}">
+  <meta name="twitter:description" content="{{ page_description | strip_newlines }}">
+  {% if og_image %}<meta name="twitter:image" content="{{ og_image | prepend: site.url }}">{% endif %}
+
+  {% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+
+  <!-- Structured data: person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Xiaohan Yan",
+    "alternateName": "颜啸晗",
+    "url": "{{ site.url }}",
+    "jobTitle": "{{ site.jobtitle }}",
+    "email": "mailto:{{ site.email }}",
+    "image": "{{ site.og_image | prepend: site.url }}",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Cornell University" },
+      { "@type": "CollegeOrUniversity", "name": "University of Washington" }
+    ],
+    "knowsAbout": ["cloud capacity planning", "AIOps", "agentic operations", "causal inference", "high dimensional statistics"],
+    "sameAs": [
+      "https://www.linkedin.com/in/{{ site.linkedin_account }}",
+      "https://github.com/{{ site.github_username }}",
+      "https://scholar.google.com/citations?user={{ site.google_scholar_id }}"
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="{{ "/images/favicon.svg" | prepend: site.baseurl }}">
+  <meta name="theme-color" content="#24292E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400&family=Titillium+Web:wght@400;600&display=swap">
   <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
-  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}" />
-<link rel='stylesheet' id='open-sans-css'  href='//fonts.googleapis.com/css?family=Open+Sans%3A300italic%2C400italic%2C600italic%2C300%2C400%2C600&#038;subset=latin%2Clatin-ext&#038;ver=4.2.4' type='text/css' media='all' />
-<link href='https://fonts.googleapis.com/css?family=Titillium+Web:600italic,600,400,400italic' rel='stylesheet' type='text/css'>
 
 {% if site.google_author %}<link rel="author" href="{{ site.google_author }}"/>{% endif %}
 {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification}}" />{% endif %}

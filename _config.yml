@@ -1,9 +1,9 @@
 # Site settings
 title: Xiaohan Yan (颜啸晗)
 email: xy257@cornell.edu
-description: > # this means to ignore newlines until "baseurl:"
-  I'm a Data Scientist and Statistician working at Microsoft Azure. 
-  Topics on my site include my professional and research development.
+description: >
+  Principal Data Science Lead at Microsoft Azure. Decision science, agentic operations,
+  and reliability for large-scale cloud capacity, with a PhD in Statistics from Cornell.
 url: "https://yanxht.github.io" # the base hostname & protocol for your site
 github_username:  yanxht
 google_scholar_id: M3uIYO4AAAAJ
@@ -14,8 +14,11 @@ markdown: kramdown
 
 # Other options
 permalink: blog/:year/:month/:title/
-jobtitle: "Data Scientist and Statistician"
+jobtitle: "Principal Data Science Lead, Microsoft Azure"
+og_image: "/images/portrait_2026.jpeg"
 excerpt_separator: "<!--more-->"
 
 exclude:
 - README.md
+- Gemfile
+- Gemfile.lock
