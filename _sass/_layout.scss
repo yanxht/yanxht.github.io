@@ -29,6 +29,10 @@ h1 {
     h3 {
         font-style: normal;
     }
+
+    &.wide {
+        max-width: none;
+    }
 }
 
 
@@ -63,8 +67,15 @@ h1 {
     height: 170px;
     border-radius: 50%;
     object-fit: cover;
+    object-position: center 22%;
     display: block;
-    margin-bottom: 1.3em;
+    margin-bottom: 0.9em;
+}
+
+.photo-caption {
+    font-size: 0.78rem;
+    color: $grey-color;
+    margin-bottom: 1.2em;
 }
 
 .home-name {
@@ -133,8 +144,89 @@ h1 {
     .home-photo {
         width: 132px;
         height: 132px;
-        margin-bottom: 1em;
+        margin-bottom: 0.7em;
     }
+}
+
+
+/**
+ * Portfolio: image cards that lead to project pages
+ */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2.2em 1.8em;
+    margin: 1.5em 0 2.4em;
+    max-width: none;
+}
+
+.card {
+    display: block;
+    color: inherit;
+
+    &:hover {
+        text-decoration: none;
+    }
+
+    &:hover .card-title {
+        color: $brand-color;
+    }
+
+    &:hover .card-figure {
+        border-color: #cfd3d8;
+    }
+}
+
+.card-figure {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #f6f7f8;
+    border: 1px solid $grey-color-light;
+    border-radius: 4px;
+    transition: border-color 0.15s ease;
+
+    img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+
+    &.is-text {
+        background: #f3f5f7;
+        color: $grey-color-dark;
+        font-size: 0.9rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        text-align: center;
+        padding: 1em;
+    }
+
+    &.is-wide {
+        aspect-ratio: 16 / 5;
+    }
+}
+
+.card-title {
+    display: block;
+    margin-top: 0.75em;
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: $text-color;
+}
+
+.card-meta {
+    display: block;
+    margin-top: 0.2em;
+    font-size: $small-font-size;
+    color: $grey-color;
+}
+
+.portfolio h3 {
+    margin-top: 2.2em;
 }
 
 

@@ -6,6 +6,8 @@ permalink: /research/aegis/
 
 <p class="entry-meta">ICSE SEIP 2023 &middot; US Patent Application 17/900,640 &middot; <a href="https://dl.acm.org/doi/abs/10.1109/ICSE-SEIP58684.2023.00026">paper</a> &middot; <a href="https://www.freepatentsonline.com/20240069999.pdf">patent application</a></p>
 
+{% include image_nocaption.html url="/images/aegis_architecture.png" width_perc=100 align="center" %}
+
 Modern cloud control plane infrastructure like Microsoft Azure has evolved into a complex one to serve customer needs for diverse types of services and adequate cloud-based resources. On such interconnected system, implementing changes at one component can have an impact on other components, even across different hierarchical computing layers. As a result of the complexity and interconnected nature of the cloud-based services, it poses a challenge to correctly attribute service quality degradation to a control plane change, to infer causality between the two and to mitigate any negative impact. 
 
 In this paper, we present Aegis, an end-to-end analytical service for attributing control plane change impact across computing layers and service components in large-scale real-world cloud systems. Aegis processes and correlates service health signals and control plane changes across components to construct the most probable causal relationship. Aegis at its core leverages a domain knowledge driven correlation algorithm to attribute platform signals to changes, and a counterfactual projection model to quantify control plane change impact to customers. Aegis can mitigate the impact of bad changes by alerting service team and recommending pausing the bad ones. 
