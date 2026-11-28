@@ -4,8 +4,8 @@ title: CV
 permalink: /cv/
 ---
 
-Last Update Time: 2026-09
+Last Update Time: 2026-11
 
-Download: [One-page résumé (PDF)](https://www.dropbox.com/scl/fi/2npmp7abydhctwvokpor9/Resume_XiaohanYan.pdf?rlkey=atbyn5fxhdgns6dy3sh44l16f&dl=1) | [Full CV (two pages, PDF)](https://www.dropbox.com/scl/fi/bo617ja4ywdc5tgzpyu8a/CV_XiaohanYan.pdf?rlkey=y7medumyzirrukavq0dzohs7b&dl=1)
+Download: [One-page résumé (PDF)](/assets/files/Resume_XiaohanYan.pdf) | [Full CV (two pages, PDF)](/assets/files/CV_XiaohanYan.pdf)
 
-{% include embedpdf.html code="scl/fi/2npmp7abydhctwvokpor9/Resume_XiaohanYan.pdf?rlkey=atbyn5fxhdgns6dy3sh44l16f&" width=100 height=800 %}
+{% include embedpdf.html path="/assets/files/Resume_XiaohanYan.pdf" width=100 height=800 %}
