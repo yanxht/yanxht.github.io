@@ -14,6 +14,12 @@
     gap: 2em;
     padding-top: 1.5em;
     padding-bottom: 1.35em;
+
+    // the base wrapper's clearfix pseudo-element would become a third flex item
+    &:after {
+        content: none;
+        display: none;
+    }
 }
 
 .site-title {
@@ -33,6 +39,7 @@
 }
 
 .site-nav {
+    margin-left: auto;
     font-size: 0.78rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
