@@ -1,0 +1,182 @@
+/**
+ * Dark mode: follow the system setting (macOS / Windows / browser "dark
+ * appearance"). The light theme above is the default; these rules apply only
+ * when the OS reports a dark preference, so the light theme is unchanged.
+ */
+@media (prefers-color-scheme: dark) {
+
+    html {
+        color-scheme: dark;
+    }
+
+    body {
+        color: #e8eaed;
+        background-color: #14161a;
+    }
+
+    ::selection {
+        background: rgba(75, 133, 190, 0.4);
+    }
+
+    a {
+        color: #8abce8;
+
+        &:hover {
+            color: #a7cef0;
+        }
+    }
+
+    /* Header + navigation */
+    .site-header {
+        border-bottom-color: #2b3037;
+        background: #14161a;
+    }
+
+    .site-title,
+    .site-title:visited,
+    .site-title:hover {
+        color: #e8eaed;
+    }
+
+    .site-nav a {
+        color: #c6cbd2;
+
+        &:hover {
+            color: #e8eaed;
+            border-bottom-color: #e8eaed;
+        }
+    }
+
+    .site-nav .sub-menu {
+        background: #1d2126;
+        border-color: #2b3037;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+
+        a {
+            color: #c6cbd2;
+
+            &:hover {
+                background: #262a30;
+                color: #e8eaed;
+            }
+        }
+    }
+
+    .menu-icon > svg path {
+        fill: #c6cbd2;
+    }
+
+    /* Headings and title-style text */
+    h1, h2, h3, h4, h5, h6,
+    .home-name,
+    .card-title,
+    .work-title a,
+    .entry-title a {
+        color: #e8eaed;
+    }
+
+    .work-title a:hover,
+    .entry-title a:hover,
+    .card:hover .card-title {
+        color: #8abce8;
+    }
+
+    /* Muted / secondary text */
+    .kicker, .kicker a,
+    .download-label, .photo-caption, .home-side, .home-role,
+    .work-meta, .news time, .card-meta, .card-desc, .entry-meta,
+    figcaption, .site-footer, .site-footer a {
+        color: #9aa3ad;
+    }
+
+    .kicker a:hover {
+        color: #a7cef0;
+    }
+
+    .site-footer a:hover {
+        color: #e8eaed;
+    }
+
+    /* Blockquote */
+    blockquote {
+        color: #c8ccd1;
+        border-left-color: #2b3037;
+    }
+
+    /* Code */
+    code {
+        background: #262a30;
+    }
+
+    pre {
+        background: #1d2126;
+        border-color: #2b3037;
+    }
+
+    /* Home portrait */
+    .home-photo {
+        border-color: #14161a;
+        box-shadow: 0 0 0 1px #2b3037;
+    }
+
+    /* Download pills on the CV pages */
+    .download-links a {
+        color: #e8eaed;
+        border-color: #2b3037;
+
+        &:hover {
+            border-color: #8abce8;
+            color: #8abce8;
+        }
+    }
+
+    /* Portfolio cards */
+    .portfolio > h2 {
+        color: #c6cbd2;
+        border-bottom-color: #2b3037;
+    }
+
+    .card-figure {
+        background: #1d2126;
+        border-color: #2b3037;
+    }
+
+    .card:hover .card-figure {
+        border-color: #3a4149;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .card-link,
+    .card:hover .card-link {
+        color: #8abce8;
+    }
+
+    /* CV document preview */
+    .doc-preview img {
+        border-color: #2b3037;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Footer */
+    .site-footer {
+        border-top-color: #2b3037;
+    }
+
+    /* Mobile nav dropdown */
+    .site-nav .trigger {
+        background: #1d2126;
+        border-color: #2b3037;
+    }
+
+    /* Syntax highlighting */
+    .highlight {
+        background: #1d2126;
+    }
+
+    /* Legacy caption images (gummibear page) */
+    .wp-caption,
+    .wp-caption dd {
+        background-color: #1d2126;
+        color: #c6cbd2;
+    }
+}
