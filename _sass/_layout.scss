@@ -51,6 +51,35 @@ h1 {
     }
 }
 
+.download-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55em;
+    margin: 0.7em 0;
+
+    a {
+        display: inline-block;
+        padding: 0.32em 0.95em;
+        border: 1px solid $grey-color-light;
+        border-radius: 999px;
+        font-size: 0.88rem;
+        color: $text-color;
+
+        &:hover {
+            border-color: $brand-color;
+            color: $brand-color;
+            text-decoration: none;
+        }
+    }
+}
+
+.download-label {
+    font-size: 0.88rem;
+    color: $grey-color;
+    margin-right: 0.35em;
+}
+
 
 /**
  * Home: a portrait rail and a prose column
@@ -83,7 +112,7 @@ h1 {
     height: 170px;
     border-radius: 50%;
     object-fit: cover;
-    object-position: center 22%;
+    object-position: center;
     display: block;
     margin-bottom: 0.9em;
     border: 3px solid #ffffff;
