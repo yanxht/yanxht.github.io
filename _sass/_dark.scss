@@ -70,12 +70,12 @@
     h1, h2, h3, h4, h5, h6,
     .home-name,
     .card-title,
-    .work-title a,
+    .home-work .work-title a,
     .entry-title a {
         color: #e8eaed;
     }
 
-    .work-title a:hover,
+    .home-work .work-title a:hover,
     .entry-title a:hover,
     .card:hover .card-title {
         color: #8abce8;
@@ -84,7 +84,7 @@
     /* Muted / secondary text */
     .kicker, .kicker a,
     .download-label, .photo-caption, .home-side, .home-role,
-    .work-meta, .news time, .card-meta, .card-desc, .entry-meta,
+    .home-work .work-meta, .news time, .card-meta, .card-desc, .entry-meta,
     figcaption, .site-footer, .site-footer a {
         color: #9aa3ad;
     }
