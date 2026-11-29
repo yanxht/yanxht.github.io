@@ -2,6 +2,8 @@
 layout: page
 title: Hierarchical Sparse Modeling
 permalink: /research/hsm/
+parent: "Portfolio"
+parent_url: /portfolio/
 ---
 
 <p class="entry-meta">Statistical Science, 2017 &middot; <a href="https://arxiv.org/abs/1512.01631">arXiv</a></p>

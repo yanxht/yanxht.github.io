@@ -2,6 +2,8 @@
 layout: page
 title: An Improved Online Penalty Parameter Selection Procedure for Lasso AR-X
 permalink: /research/lassoarx/
+parent: "Portfolio"
+parent_url: /portfolio/
 ---
 
 <p class="entry-meta">arXiv preprint, 2020 &middot; <a href="http://arxiv.org/abs/2010.07594">arXiv</a></p>

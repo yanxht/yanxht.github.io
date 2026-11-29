@@ -3,12 +3,24 @@
 
 - title: "Portfolio"
   href: "/portfolio/"
+  subcategories:
+    - subtitle: "Aegis: change attribution"
+      subhref: "/research/aegis/"
+    - subtitle: "Rare feature selection"
+      subhref: "/research/rare/"
+    - subtitle: "Hierarchical sparse modeling"
+      subhref: "/research/hsm/"
+    - subtitle: "Tree-aggregated microbiome models"
+      subhref: "/research/trac/"
+    - subtitle: "Online lasso AR-X penalty selection"
+      subhref: "/research/lassoarx/"
+    - subtitle: "Bernoulli autoregression"
+      subhref: "/research/bar/"
+    - subtitle: "SUID studies"
+      subhref: "/research/other/"
 
 - title: "CV"
   href: "/cv/"
-
-- title: "简历"
-  href: "/cv-chinese/"
 
 
 #- title: "gummibear"

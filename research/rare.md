@@ -2,6 +2,8 @@
 layout: page
 title: Rare Feature Selection in High Dimensions
 permalink: /research/rare/
+parent: "Portfolio"
+parent_url: /portfolio/
 ---
 
 <p class="entry-meta">Journal of the American Statistical Association, 2021 &middot; <a href="https://www.tandfonline.com/doi/abs/10.1080/01621459.2020.1796677">paper</a> &middot; <a href="https://arxiv.org/abs/1803.06675">arXiv</a></p>

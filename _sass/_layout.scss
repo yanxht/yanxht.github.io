@@ -14,6 +14,22 @@
     margin-bottom: 1.7em;
 }
 
+.kicker {
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $grey-color;
+    margin-bottom: 0.9em;
+
+    a {
+        color: $grey-color;
+
+        &:hover {
+            color: $brand-color;
+        }
+    }
+}
+
 h1.post-title,
 h1 {
     letter-spacing: -0.01em;
@@ -152,11 +168,23 @@ h1 {
 /**
  * Portfolio: image cards that lead to project pages
  */
+.portfolio > h2 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $grey-color-dark;
+    border-bottom: 1px solid $grey-color-light;
+    padding-bottom: 0.7em;
+    margin-top: 3.2em;
+    margin-bottom: 1.6em;
+}
+
 .portfolio-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 2.2em 1.8em;
-    margin: 1.5em 0 2.4em;
+    gap: 2.4em 1.8em;
+    margin: 0 0 1em;
     max-width: none;
 }
 
@@ -173,7 +201,16 @@ h1 {
     }
 
     &:hover .card-figure {
-        border-color: #cfd3d8;
+        border-color: #cdd2d8;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
+    }
+
+    &:hover .card-figure img {
+        transform: scale(1.03);
+    }
+
+    &:hover .card-link {
+        color: darken($brand-color, 8%);
     }
 }
 
@@ -185,13 +222,14 @@ h1 {
     overflow: hidden;
     background: #f6f7f8;
     border: 1px solid $grey-color-light;
-    border-radius: 4px;
-    transition: border-color 0.15s ease;
+    border-radius: 6px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
 
     img {
         max-width: 100%;
         max-height: 100%;
         object-fit: contain;
+        transition: transform 0.2s ease;
     }
 
     &.is-text {
@@ -223,6 +261,22 @@ h1 {
     margin-top: 0.2em;
     font-size: $small-font-size;
     color: $grey-color;
+}
+
+.card-desc {
+    display: block;
+    margin-top: 0.55em;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: #3d4249;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 0.6em;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: $brand-color;
 }
 
 .portfolio h3 {

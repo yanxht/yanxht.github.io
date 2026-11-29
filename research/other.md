@@ -2,6 +2,8 @@
 layout: page
 title: Other Research
 permalink: /research/other/
+parent: "Portfolio"
+parent_url: /portfolio/
 ---
 
 <p class="entry-meta">The Journal of Pediatrics, 2020 &middot; Scientific Reports, 2021 &middot; <a href="https://www.sciencedirect.com/science/article/pii/S002234762030010X">paper</a> &middot; <a href="https://www.nature.com/articles/s41598-021-81613-w">paper</a></p>

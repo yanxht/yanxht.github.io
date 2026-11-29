@@ -2,6 +2,8 @@
 layout: page
 title: Attributing Change Impact in Cloud Systems with Aegis
 permalink: /research/aegis/
+parent: "Portfolio"
+parent_url: /portfolio/
 ---
 
 <p class="entry-meta">ICSE SEIP 2023 &middot; US Patent Application 17/900,640 &middot; <a href="https://dl.acm.org/doi/abs/10.1109/ICSE-SEIP58684.2023.00026">paper</a> &middot; <a href="https://www.freepatentsonline.com/20240069999.pdf">patent application</a></p>

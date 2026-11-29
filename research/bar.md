@@ -2,6 +2,8 @@
 layout: page
 title: Bernoulli Auto Regressive Framework for Link Prediction
 permalink: /research/bar/
+parent: "Portfolio"
+parent_url: /portfolio/
 ---
 
 <p class="entry-meta">arXiv preprint, 2020 &middot; <a href="https://arxiv.org/abs/2007.11811">arXiv</a></p>

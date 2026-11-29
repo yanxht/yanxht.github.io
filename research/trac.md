@@ -2,6 +2,8 @@
 layout: page
 title: Tree-Aggregation of Compositional Data
 permalink: /research/trac/
+parent: "Portfolio"
+parent_url: /portfolio/
 ---
 
 <p class="entry-meta">Scientific Reports, 2021 &middot; <a href="https://www.nature.com/articles/s41598-021-93645-3">paper</a> &middot; <a href="https://www.biorxiv.org/content/10.1101/2020.09.01.277632v1">bioRxiv</a></p>
