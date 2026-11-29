@@ -16,8 +16,10 @@
       subhref: "/research/lassoarx/"
     - subtitle: "Bernoulli autoregression"
       subhref: "/research/bar/"
-    - subtitle: "SUID studies"
-      subhref: "/research/other/"
+    - subtitle: "Geographic variation in SUID"
+      subhref: "/research/suid-geography/"
+    - subtitle: "Altitude and SUID risk"
+      subhref: "/research/suid-altitude/"
 
 - title: "CV"
   href: "/cv/"

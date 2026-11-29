@@ -1,0 +1,9 @@
+{% if page.links %}
+<h2>Links</h2>
+<ul class="links-list">
+  {% for link in page.links %}
+  <li><a href="{{ link.href }}">{{ link.label }}</a>{% if link.note %} <span class="link-note">&middot; {{ link.note }}</span>{% endif %}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+<p class="backlink"><a href="/portfolio/">&larr; Back to portfolio</a></p>

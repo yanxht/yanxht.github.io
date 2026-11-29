@@ -2,6 +2,7 @@
 layout: page
 title: CV
 permalink: /cv/
+wide: true
 ---
 
 Last Update Time: 2026-11
