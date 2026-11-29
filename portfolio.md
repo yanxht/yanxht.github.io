@@ -8,7 +8,7 @@ description: "Selected public work on cloud reliability and high dimensional sta
 
 <div class="portfolio">
 
-<p>My graduate research was in <em>high dimensional statistics</em>, where the number of variables often exceeded the number of observations. Since joining Microsoft in 2018 I moved into large-scale product analytics, and since 2020 my work has gravitated towards AIOps: using AI to make cloud infrastructure more reliable, resilient, and efficient. The projects below are the ones I can show publicly. Each opens a page with the problem, the method, the result, and the paper or patent it produced. For the complete publication list, see <a href="https://scholar.google.com/citations?user=M3uIYO4AAAAJ">Google Scholar</a>.</p>
+<p>My graduate research was in <em>high dimensional statistics</em>, where the number of variables often exceeded the number of observations. Since joining Microsoft in 2018 I moved into large-scale product analytics, and since 2020 my work has gravitated towards AIOps: using AI to make cloud infrastructure more reliable, resilient, and efficient. The projects below are the ones I can show publicly. For the complete publication list, see <a href="https://scholar.google.com/citations?user=M3uIYO4AAAAJ">Google Scholar</a>.</p>
 
 <h2>Cloud systems</h2>
 
