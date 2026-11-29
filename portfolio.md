@@ -14,12 +14,14 @@ description: "Selected public work on cloud reliability and high dimensional sta
 
 <div class="portfolio-grid">
 
-  <a class="card" href="/research/aegis/">
+  <a class="card feature" href="/research/aegis/">
     <span class="card-figure"><img src="/images/portfolio/aegis.png" alt="Aegis architecture: control plane changes correlated with service health signals"></span>
-    <span class="card-title">Aegis: change attribution for cloud rollouts</span>
-    <span class="card-meta">ICSE SEIP 2023 &middot; US Patent Application 17/900,640</span>
-    <span class="card-desc">A change management system for large-scale cloud. Cross-layer correlation attributes failures to in-flight rollouts, a counterfactual model projects customer impact, and automatic stop decisions catch bad changes before they spread.</span>
-    <span class="card-link">Open <span aria-hidden="true">&rarr;</span></span>
+    <span class="feature-body">
+      <span class="card-title">Aegis: change attribution for cloud rollouts</span>
+      <span class="card-meta">ICSE SEIP 2023 &middot; US Patent Application 17/900,640</span>
+      <span class="card-desc">A change management system for large-scale cloud. Cross-layer correlation attributes failures to in-flight rollouts, a counterfactual model projects customer impact, and automatic stop decisions catch bad changes before they spread.</span>
+      <span class="card-link">Open <span aria-hidden="true">&rarr;</span></span>
+    </span>
   </a>
 
 </div>
@@ -52,8 +54,8 @@ description: "Selected public work on cloud reliability and high dimensional sta
     <span class="card-link">Open <span aria-hidden="true">&rarr;</span></span>
   </a>
 
-  <a class="card card--wide" href="/research/lassoarx/">
-    <span class="card-figure"><img src="/images/lasso_arx.png" alt="Online penalty parameter paths for lasso AR-X"></span>
+  <a class="card" href="/research/lassoarx/">
+    <span class="card-figure is-text"><span class="fig-text">Penalty selection<br>over a time series</span></span>
     <span class="card-title">Online penalty selection for lasso AR-X</span>
     <span class="card-meta">arXiv preprint, 2020</span>
     <span class="card-desc">An online procedure for choosing the penalty parameter in l1-penalized autoregressive models with exogenous variables.</span>

@@ -11,4 +11,7 @@ permalink: /cv-chinese/
   <a href="/assets/files/CV_XiaohanYan_Chinese.pdf">完整版 CV（两页）</a>
 </p>
 
-{% include embedpdf.html path="/assets/files/Resume_XiaohanYan_Chinese.pdf" width=100 height=800 %}
+<figure class="doc-preview">
+  <a href="/assets/files/Resume_XiaohanYan_Chinese.pdf"><img src="/images/preview/resume-cn-p1.png" alt="一页简历，第 1 页"></a>
+  <figcaption><a href="/assets/files/Resume_XiaohanYan_Chinese.pdf">打开简历</a></figcaption>
+</figure>

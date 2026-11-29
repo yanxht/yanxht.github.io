@@ -17,4 +17,7 @@ Last Update Time: 2026-11
   <a href="/assets/files/CV_XiaohanYan_Chinese.pdf">完整版 CV（两页）</a>
 </p>
 
-{% include embedpdf.html path="/assets/files/Resume_XiaohanYan.pdf" width=100 height=800 %}
+<figure class="doc-preview">
+  <a href="/assets/files/Resume_XiaohanYan.pdf"><img src="/images/preview/resume-en-p1.png" alt="One-page résumé, page 1"></a>
+  <figcaption><a href="/assets/files/Resume_XiaohanYan.pdf">Open the résumé</a></figcaption>
+</figure>
