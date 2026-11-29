@@ -86,6 +86,8 @@ h1 {
     object-position: center 22%;
     display: block;
     margin-bottom: 0.9em;
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 1px $grey-color-light;
 }
 
 .photo-caption {
@@ -212,6 +214,14 @@ h1 {
     display: block;
     color: inherit;
 
+    &.card--wide {
+        grid-column: 1 / -1;
+
+        .card-figure {
+            aspect-ratio: 16 / 5;
+        }
+    }
+
     &:hover {
         text-decoration: none;
     }
@@ -238,11 +248,13 @@ h1 {
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    padding: 0.8em;
     aspect-ratio: 4 / 3;
     overflow: hidden;
     background: #f6f7f8;
     border: 1px solid $grey-color-light;
-    border-radius: 6px;
+    border-radius: 8px;
     transition: border-color 0.15s ease, box-shadow 0.15s ease;
 
     img {

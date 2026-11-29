@@ -48,6 +48,9 @@
         display: inline-block;
         margin-left: 1.7em;
         position: relative;
+        // keep the hover area continuous across the gap to the dropdown
+        padding-bottom: 0.9em;
+        margin-bottom: -0.9em;
     }
 
     .menu > li:first-child {

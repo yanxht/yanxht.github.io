@@ -52,8 +52,8 @@ description: "Selected public work on cloud reliability and high dimensional sta
     <span class="card-link">Open <span aria-hidden="true">&rarr;</span></span>
   </a>
 
-  <a class="card" href="/research/lassoarx/">
-    <span class="card-figure"><img src="/images/portfolio/lassoarx.png" alt="Online penalty parameter paths for lasso AR-X"></span>
+  <a class="card card--wide" href="/research/lassoarx/">
+    <span class="card-figure"><img src="/images/lasso_arx.png" alt="Online penalty parameter paths for lasso AR-X"></span>
     <span class="card-title">Online penalty selection for lasso AR-X</span>
     <span class="card-meta">arXiv preprint, 2020</span>
     <span class="card-desc">An online procedure for choosing the penalty parameter in l1-penalized autoregressive models with exogenous variables.</span>
