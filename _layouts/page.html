@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<div class="post">
+<div class="post{% if page.centered %} centered{% endif %}">
 
   {% if page.parent %}
   <p class="kicker"><a href="{{ page.parent_url }}">&larr; {{ page.parent }}</a></p>

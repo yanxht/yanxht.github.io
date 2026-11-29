@@ -51,6 +51,20 @@ h1 {
     }
 }
 
+.post.centered .post-header,
+.post.centered .post-content {
+    text-align: center;
+}
+
+.post.centered .download-links {
+    justify-content: center;
+}
+
+.post.centered .doc-preview img {
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .download-links {
     display: flex;
     flex-wrap: wrap;
@@ -232,7 +246,7 @@ h1 {
 }
 
 .portfolio > p {
-    max-width: $measure;
+    max-width: none;
 }
 
 .doc-preview {
@@ -330,22 +344,7 @@ h1 {
         transition: transform 0.2s ease;
     }
 
-    &.is-text {
-        background: #f6f7f8;
-        color: $grey-color-dark;
-        text-align: center;
-        padding: 1em;
-
-        .fig-text {
-            font-family: "Charter", "Bitstream Charter", "Iowan Old Style", Georgia, serif;
-            font-style: italic;
-            font-size: 1.12rem;
-            line-height: 1.4;
-            color: $grey-color-dark;
-        }
-    }
-
-    &.is-wide {
+    &.is-panorama {
         aspect-ratio: 16 / 5;
     }
 }

@@ -55,7 +55,7 @@ description: "Selected public work on cloud reliability and high dimensional sta
   </a>
 
   <a class="card" href="/research/lassoarx/">
-    <span class="card-figure is-text"><span class="fig-text">Penalty selection<br>over a time series</span></span>
+    <span class="card-figure is-panorama"><img src="/images/lasso_arx.png" alt="Timeline of the online penalty parameter selection procedure for lasso AR-X"></span>
     <span class="card-title">Online penalty selection for lasso AR-X</span>
     <span class="card-meta">arXiv preprint, 2020</span>
     <span class="card-desc">An online procedure for choosing the penalty parameter in l1-penalized autoregressive models with exogenous variables.</span>

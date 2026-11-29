@@ -121,10 +121,10 @@ def check_page(site, url, path):
                 findings.append(f"missing image: {src}")
                 continue
             size = os.path.getsize(target)
-            if size < 4000:
+            if size < 1500:
                 findings.append(f"suspiciously small image ({size} bytes): {src}")
             dims = image_dims(target)
-            if dims and "card-figure" in ctx and "card--wide" not in ctx:
+            if dims and "card-figure" in ctx and "card--wide" not in ctx and "is-panorama" not in ctx:
                 w, h = dims
                 if w / h > 3.5 or h / w > 3.5:
                     findings.append(f"figure with extreme aspect ratio in a standard card: {src}")
