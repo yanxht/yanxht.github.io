@@ -8,7 +8,6 @@ permalink: /about/
 
   <aside class="home-side">
     <img class="home-photo" src="/images/portrait_square.jpg" alt="Xiaohan Yan">
-    <p class="photo-caption">Photo taken in 2026</p>
   </aside>
 
   <div class="home-main">

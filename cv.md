@@ -18,5 +18,4 @@ Last Update Time: 2026-11
 
 <figure class="doc-preview">
   <a href="/assets/files/Resume_XiaohanYan.pdf"><img src="/images/preview/resume-en-p1.png" alt="One-page résumé, page 1"></a>
-  <figcaption><a href="/assets/files/Resume_XiaohanYan.pdf">Open the résumé</a></figcaption>
 </figure>
