@@ -12,6 +12,11 @@
 
 .post-header {
     margin-bottom: 1.7em;
+    text-align: right;
+}
+
+.page-title {
+    text-align: right;
 }
 
 .kicker {
@@ -36,8 +41,6 @@ h1 {
 }
 
 .post-content {
-    max-width: $measure;
-
     h2 {
         margin-top: 2.6em;
     }
@@ -45,24 +48,6 @@ h1 {
     h3 {
         font-style: normal;
     }
-
-    &.wide {
-        max-width: none;
-    }
-}
-
-.post.centered .post-header,
-.post.centered .post-content {
-    text-align: center;
-}
-
-.post.centered .download-links {
-    justify-content: center;
-}
-
-.post.centered .doc-preview img {
-    margin-left: auto;
-    margin-right: auto;
 }
 
 .download-links {
@@ -154,8 +139,6 @@ h1 {
 }
 
 .home-main {
-    max-width: $measure;
-
     p {
         margin-bottom: 1.1em;
     }
@@ -256,6 +239,8 @@ h1 {
         display: block;
         width: 100%;
         max-width: 620px;
+        margin-left: auto;
+        margin-right: auto;
         border: 1px solid $grey-color-light;
         border-radius: 2px;
         box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
@@ -416,10 +401,6 @@ h1 {
     font-size: $small-font-size;
     color: $grey-color;
     margin: 0.2em 0 0.5em;
-}
-
-.entry p {
-    max-width: $measure;
 }
 
 .links-list {

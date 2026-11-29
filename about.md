@@ -13,7 +13,7 @@ permalink: /about/
 
   <div class="home-main">
 
-    <h1>About</h1>
+    <h1 class="page-title">About</h1>
 
     <p>I'm Xiaohan Yan (颜啸晗 in Chinese), originally from <a href="https://en.wikipedia.org/wiki/Tai%27an">Tai'an, Shandong</a>. My parents were first-generation college graduates from rural China. Very much knowing the value of higher education, they supported me to pursue my studies in the States.</p>
 

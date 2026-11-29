@@ -2,8 +2,6 @@
 layout: page
 title: 简历
 permalink: /cv-chinese/
-wide: true
-centered: true
 ---
 
 更新时间: 2026-11
